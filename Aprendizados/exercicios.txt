@@ -1,0 +1,64 @@
+Exercício 1: Analisador de Matriz Numérica
+Este é um aquecimento para garantir que você dominou o fluxo de criação da matriz e consegue manipulá-la depois de pronta.
+
+Objetivo: Criar uma matriz quadrada (mesmo número de linhas e colunas) com números inteiros e depois calcular a soma dos elementos da sua diagonal principal.
+
+Passos:
+
+Pergunte ao usuário o tamanho da matriz quadrada (ex: se ele digitar 3, a matriz será 3x3).
+
+Use a técnica de laços aninhados para pedir ao usuário que digite o valor para cada posição da matriz.
+
+Após a matriz estar completa, exiba-a na tela de forma organizada para que o usuário possa conferir.
+
+Crie um laço para percorrer a matriz e somar apenas os elementos da diagonal principal (as posições [0][0], [1][1], [2][2], etc.).
+
+Ao final, imprima o resultado da soma.
+
+Desafio Bônus: Calcule e imprima também a soma da diagonal secundária.
+
+
+Exercício 2: Boletim Escolar Dinâmico
+Aqui, a complexidade aumenta um pouco, pois vamos misturar tipos de dados (nomes e notas).
+
+Objetivo: Criar um sistema que armazena o nome e as notas de vários alunos e depois exibe um boletim completo.
+
+Passos:
+
+Pergunte ao usuário quantos alunos ele deseja cadastrar.
+
+Pergunte quantas notas serão cadastradas para cada aluno.
+
+Crie um laço que se repita para cada aluno. Dentro desse laço, você vai:
+a. Pedir o nome do aluno (que será uma string).
+b. Criar uma lista para as notas desse aluno.
+c. Criar um laço aninhado para pedir cada uma das notas (float) e adicioná-las à lista de notas.
+
+Sua estrutura de dados final será uma lista aninhada, onde cada elemento interno será uma lista contendo o nome do aluno e, em seguida, suas notas. Ex: boletim = [['Kayã', 9.5, 8.0], ['Rodrigo', 7.0, 6.5]].
+
+Após cadastrar todos, crie um novo laço para percorrer a estrutura boletim e exibir as informações de cada aluno, incluindo a sua média.
+
+Saída esperada:
+
+Aluno: Kayã | Notas: [9.5, 8.0] | Média: 8.75
+Aluno: Rodrigo | Notas: [7.0, 6.5] | Média: 6.75
+
+
+Exercício 3: Controle de Carga Aérea
+Este é o mais próximo da nossa realidade na Azul. Vamos simular o carregamento de um compartimento de carga de uma aeronave.
+
+Objetivo: Criar uma representação de um porão de carga, permitir que o usuário insira o peso de cada contêiner e, no final, calcular o peso total para garantir que não exceda o limite de segurança.
+
+Passos:
+
+Pergunte ao usuário como o porão de carga é organizado: peça o número de fileiras e o número de posições por fileira.
+
+Crie uma "matriz" que represente o porão, pedindo ao usuário para digitar o peso (float, em kg) de cada contêiner em cada posição. Se uma posição estiver vazia, o usuário deve digitar 0.
+
+Exiba o mapa do porão de carga com os pesos de cada contêiner.
+
+Calcule o peso total da carga somando o peso de todos os contêineres.
+
+Defina um limite de peso (ex: limite_peso = 5000.0).
+
+Verifique se o peso_total excede o limite_peso e exiba uma mensagem de status: "Status: Voo liberado. Peso total de X kg." ou "Status: ALERTA! Excesso de peso. Y kg acima do limite de 5000.0 kg.".
